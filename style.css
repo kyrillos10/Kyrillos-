@@ -82,3 +82,10 @@ background:conic-gradient(from 140deg,var(--accent),var(--accent2),var(--accent)
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr;gap:34px}.portrait{order:-1}.b1{left:0}.b2{right:0}nav a{margin-left:12px;font-size:13px}#theme{margin-left:12px}}
 @media(max-width:420px){nav a:nth-child(4){display:none}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv,.st{opacity:1;transform:none}}
+.gs .rv,.gs .st{opacity:1;transform:none}
+.gs .st{transition:border-color .3s,box-shadow .3s}
+.gs .st.rdy{transition:transform .25s,border-color .3s,box-shadow .3s}
+.gs .proj.st.rdy{transition:transform .15s ease-out,border-color .3s,box-shadow .3s}
+.gs .kpi.st:hover{transform:translateY(-4px)}
+.chartbox{position:relative;height:230px;margin-top:14px}
+.chartnote{font-size:12px;color:var(--muted);margin:8px 0 0}
