@@ -13,7 +13,7 @@ e3t:"Negotiation & follow-up",e3p:"Agreeing terms, staying calm under pressure a
 e4t:"Still learning",e4p:"HR fundamentals, structured interviewing, Egyptian labor law basics and HR metrics in Excel.",
 h_proj:"Projects",s_proj:"Practice case studies, built to learn rather than client work.",
 h_skills:"Skills",s_skills:"Honest levels: strong where I have years of practice, learning where I’m new.",k_tools:"Tools & strengths",
-h_contact:"Contact",s_contact:"Let’s talk about your team.",ct_p:"Open to junior HR, recruitment and HR-assistant roles, and trainee programs.",cv:"Download CV",foot:"Kyrillos · Aswan, Egypt"},
+h_contact:"Contact",s_contact:"Let’s talk about your team.",ct_p:"Open to junior HR, recruitment and HR-assistant roles, and trainee programs.",cv:"Download CV",cv_t:"Resume",cv_p:"Download my CV for my full background and contact details.",foot:"Kyrillos · Aswan, Egypt"},
 kpis:[["Years in sales & customer service",5,"+"],["Year learning HR",1,""],["HR practice projects",3,""],["Tools",5,""]],
 skills:[["Communication & persuasion",90,"Strong"],["Excel",85,"Strong"],["Candidate screening & interviewing",45,"Learning"],["Onboarding & job descriptions",45,"Learning"],["HR metrics & analytics",35,"Beginner"],["Egyptian labor law",30,"Beginner"]],
 chips:["Recruitment basics","Interviewing","Onboarding","Job descriptions","Excel","HR metrics","Customer relations","Negotiation","MIS"],
@@ -36,7 +36,7 @@ e3t:"التفاوض والمتابعة",e3p:"الاتفاق على الشروط 
 e4t:"ما زلت أتعلّم",e4p:"أساسيات الموارد البشرية، والمقابلات المنظمة، ومبادئ قانون العمل المصري، ومؤشرات الموارد البشرية في Excel.",
 h_proj:"المشاريع",s_proj:"حالات دراسية تطبيقية للتعلّم، وليست أعمالًا لعملاء.",
 h_skills:"المهارات",s_skills:"مستويات صادقة: قوي حيث لدي سنوات من الممارسة، وأتعلّم حيث أنا جديد.",k_tools:"الأدوات ونقاط القوة",
-h_contact:"تواصل",s_contact:"لنتحدث عن فريقك.",ct_p:"متاح لوظائف المبتدئين في الموارد البشرية والاستقطاب ومساعد موارد بشرية وبرامج التدريب.",cv:"تحميل السيرة الذاتية",foot:"كيرلس · أسوان، مصر"},
+h_contact:"تواصل",s_contact:"لنتحدث عن فريقك.",ct_p:"متاح لوظائف المبتدئين في الموارد البشرية والاستقطاب ومساعد موارد بشرية وبرامج التدريب.",cv:"تحميل السيرة الذاتية",cv_t:"السيرة الذاتية",cv_p:"حمّل سيرتي الذاتية لتعرف خلفيتي الكاملة وبيانات التواصل.",foot:"كيرلس · أسوان، مصر"},
 kpis:[["سنوات في المبيعات وخدمة العملاء",5,"+"],["سنة في تعلّم الموارد البشرية",1,""],["مشاريع تطبيقية",3,""],["أدوات",5,""]],
 skills:[["التواصل والإقناع",90,"قوي"],["Excel",85,"قوي"],["فرز المرشحين والمقابلات",45,"أتعلّم"],["التهيئة والأوصاف الوظيفية",45,"أتعلّم"],["مؤشرات وتحليلات HR",35,"مبتدئ"],["قانون العمل المصري",30,"مبتدئ"]],
 chips:["أساسيات الاستقطاب","المقابلات","التهيئة","الأوصاف الوظيفية","Excel","مؤشرات HR","علاقات العملاء","التفاوض","نظم المعلومات الإدارية"],
@@ -89,7 +89,7 @@ if(RM){el.textContent=w[0];return}
 (function tick(){const s=w[wi];if(!del){cj++;if(cj>=s.length){del=true;el.textContent=s;return tm=setTimeout(tick,1800)}}else{cj--;if(cj<=0){del=false;wi=(wi+1)%w.length}}
 el.textContent=[...s].slice(0,cj).join("")||"\u200b";tm=setTimeout(tick,del?35:70)})()}
 function render(){const d=D[lang];if(ch){ch.destroy();ch=null}document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.title=d.title;
-document.querySelectorAll("[data-t]").forEach(e=>e.textContent=d.t[e.dataset.t]);$("#lang").textContent=d.btn;$("#cv").href=lang==="ar"?"cv-ar.pdf":"cv-en.pdf";
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=d.t[e.dataset.t]);$("#lang").textContent=d.btn;
 $("#kpis").innerHTML=d.kpis.map((k,i)=>`<div class="kpi st" style="transition-delay:${.1*i}s"><b data-n="${k[1]}" data-s="${k[2]}">0</b><small>${k[0]}</small></div>`).join("");
 $("#bars").innerHTML=d.skills.map(s=>`<div class="bar"><div><span>${s[0]}</span><span class="mono">${s[2]}</span></div><div class="track"><div class="fill" data-w="${s[1]}"></div></div></div>`).join("");
 $("#chips").innerHTML=d.chips.map(c=>`<span>${c}</span>`).join("");
